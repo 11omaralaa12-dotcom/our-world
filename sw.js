@@ -5,8 +5,8 @@ messaging.onBackgroundMessage(p=>{
   const d=p.data||{};
   return self.registration.showNotification(d.title||'Our Secret Place',{body:d.body||'',icon:'icon-192.png',badge:'icon-192.png',tag:d.tag||'osp',renotify:true,dir:'rtl',lang:'ar',data:{view:d.view||'home'}});
 });
-const CACHE='osp-v2';
-self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(CACHE).then(c=>c.addAll(['./','index.html','manifest.json','icon-192.png','icon-512.png','monogram.jpg','paper.jpg']).catch(()=>{})))});
+const CACHE='osp-v3';
+self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(CACHE).then(c=>c.addAll(['./','index.html','manifest.json','icon-192.png','icon-512.png','monogram.jpg']).catch(()=>{})))});
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch',e=>{
   const u=new URL(e.request.url);
