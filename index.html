@@ -254,7 +254,7 @@ const firebaseConfig={
 // مفتاح Web Push من Firebase Console ← Project settings ← Cloud Messaging ← Web Push certificates (اتركه فارغاً لو مش هتفعّل إشعارات الموبايل)
 const VAPID_KEY='';
 // الحسابان المسموح لهما (يُنشآن من Firebase Authentication ← Users)
-const EMAILS={'11omaralaa12@gmail.com.app':'omar','rawanshded88@gmail.com.app':'rawan'};
+const EMAILS={'11omaralaa12@gmail.com':'omar','rawanshded88@gmail.com':'rawan'};
 firebase.initializeApp(firebaseConfig);
 const auth=firebase.auth(), db=firebase.database(), TS=firebase.database.ServerValue.TIMESTAMP;
 auth.setPersistence(firebase.auth.Auth.Persistence.LOCAL).catch(()=>auth.setPersistence(firebase.auth.Auth.Persistence.NONE).catch(()=>{}));
